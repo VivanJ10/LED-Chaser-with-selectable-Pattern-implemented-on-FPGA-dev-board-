@@ -73,22 +73,22 @@ The testbench steps through all four switch settings. To keep the simulation sho
 ### 1. `sw = 00`: OFF
 Right after reset all LEDs stay off (`led = 0000`).
 
-![OFF pattern](docs/waveforms/sim_off.png)
+![OFF pattern](sim_off.png)
 
 ### 2. `sw = 01`: Ring
 One LED moves down the row (`0400 → 0200 → … → 0001`), then wraps around to `8000` and keeps going.
 
-![Ring pattern](docs/waveforms/sim_ring.png)
+![Ring pattern](sim_ring.png)
 
 ### 3. `sw = 10`: Ping-Pong
 One LED sweeps from `led[15]` down to `led[0]`, bounces, and sweeps back up, which makes the V-shape in the waveform.
 
-![Ping-Pong pattern](docs/waveforms/sim_pingpong.png)
+![Ping-Pong pattern](sim_pingpong.png)
 
 ### 4. `sw = 11`: KITT Scanner
 Same bounce as Ping-Pong, but with two LEDs lit at once, so the moving dot has a trailing "fade".
 
-![KITT scanner pattern](docs/waveforms/sim_kitt.png)
+![KITT scanner pattern](sim_kitt.png)
 
 ---
 
